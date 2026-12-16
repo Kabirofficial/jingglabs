@@ -1,0 +1,22 @@
+{
+  "name": "Jingg Labs",
+  "short_name": "Jingg Labs",
+  "description": "Jingg Labs builds applied AI systems and the backend that runs them, from computer vision and LLM apps to APIs and deployment.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
